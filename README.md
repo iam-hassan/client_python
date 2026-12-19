@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@prometheus](https://github.com/prometheus) in [prometheus/client_python](https://github.com/prometheus/client_python).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
-
----
-
 # Prometheus Python Client
 
 The official Python client for [Prometheus](https://prometheus.io).
